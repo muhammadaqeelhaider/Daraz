@@ -315,7 +315,7 @@ header {
 }
 
 .negative-margin {
-  margin-top: -20px; /* Small layout adjustment to grant breathing room after orange section */
+  margin-top: -20px;
   position: relative;
   z-index: 10;
 }
@@ -834,9 +834,11 @@ footer i:hover {
 }
 
 /* FLOATING UTILITIES */
+
+/* 1. UPPER ARROW BUTTON (Moved to the Top position) */
 #topBtn {
   position: fixed;
-  bottom: 30px;
+  bottom: 95px; /* Swapped: Stacked up top */
   right: 30px;
   width: 50px;
   height: 50px;
@@ -847,7 +849,7 @@ footer i:hover {
   font-size: 18px;
   cursor: pointer;
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
-  display: none;
+  display: none; /* Controlled via Scroll JS */
   justify-content: center;
   align-items: center;
   z-index: 99;
@@ -859,9 +861,10 @@ footer i:hover {
   transform: translateY(-5px) scale(1.05);
 }
 
+/* 2. WHATSAPP BUTTON (Moved to the Bottom position) */
 .whatsapp-float {
   position: fixed;
-  bottom: 95px;
+  bottom: 30px; /* Swapped: Sits cleanly at the very bottom */
   right: 30px;
   width: 50px;
   height: 50px;
